@@ -76,6 +76,26 @@ const CARDS = [
 
 { name: " ", text: "Ota kolme (3) huikkaa.", image: "ottaa.png", copies: 4 },
 
+{ name: "Korkojen kera", text: "Pelaaja, joka saa sinut seuraavaksi juomaan, joutuu itse juomaan tuplasti sen, minkä sinä joit.", image: "placeholder.png", copies: 4 },
+
+{ name: "Totuus noussut ilmiöksi", text: "Sano kärkkäin mielipiteesi. Pelaajat, jotka EIVÄT ole kanssasi samaa mieltä, juovat.", image: "placeholder.png", copies: 4 },
+
+{ name: "Nenätohtori", text: "Mittaa oikealla ja vasemmalla puolellasi istuvien pelaajien nenät. Isompi nenä juo kolme (3) huikkaa.", image: "placeholder.png", copies: 4 },
+
+{ name: " ", text: "Juo, jos nauroit.", image: "placeholder.png", copies: 4 },
+
+{ name: " ", text: "Pelaaja, joka on viimeksi ulostanut muualle kuin vessanpönttöön, juo kolme (3) kulausta.", image: "placeholder.png", copies: 4 },
+
+{ name: "Matkailija", text: "Kumpi on käynyt ulkomailla viimeksi: sinä vai vasemmalla puolellasi istuva pelaaja? Viimeisimpänä ulkomailla käynyt juo.", image: "placeholder.png", copies: 4 },
+
+{ name: " ", text: "Nuorimman kanssa ollut ottaa 3 huikkaa. (Vain täysi-ikäiset lasketaan.)", image: "placeholder.png", copies: 4 },
+
+{ name: " ", text: "Pelaaja, joka on käyttänyt eniten rahaa yksittäiseen lahjaan naiselle, juo kolme (3) huikkaa.", image: "placeholder.png", copies: 4 },
+
+{ name: " ", text: "Viimeksi kapselin syönyt juo kolme (3) huikkaa. (Lääke, lisäravinne jne.)", image: "placeholder.png", copies: 4 },
+
+{ name: " ", text: "Viimeksi naisoletetun kanssa riidellyt juo kolme (3) huikkaa.", image: "placeholder.png", copies: 4 },
+
   // Special card: draw:true replaces the image with a canvas the player draws on.
   { name: "Itävaltalainen maalari", text: "Piirrä jokin esine tästä huoneesta. Ensimmäisenä oikein arvannut pelaaja ei juo. Muut juovat.", draw: true, copies: 4 },
 ];
