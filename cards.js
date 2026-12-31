@@ -38,8 +38,6 @@ const CARDS = [
 
 { name: "Oon aika big", text: "Kumpi painaa enemmän: sinä vai vasemmalla puolellasi istuva pelaaja? Pienempi juo.", image: "big.png", copies: 4 },
 
-{ name: "olkapäähippa", text: "vastakkaista pelaajaa vastaan. häviäjä juo 3 huikkaa", image: "", textDelay: 5000, copies: 4 },
-
 { name: "Työtön", text: "Kerää vierustovereiltasi toimeentulotukea. (Yksi huikka molemmilta.)", image: "vastaan.png", copies: 4 },
 
 { name: "Huhhuh pitkä teksti", text: "Lue yksi lause kirjasta sönköttämättä tai juo kolme (3) huikkaa.", image: "kirja.png", copies: 4 },
